@@ -1,0 +1,4 @@
+// .vscode/settings.json
+{
+  "editor.defaultFormatter": "hashicorp.terraform"
+}
